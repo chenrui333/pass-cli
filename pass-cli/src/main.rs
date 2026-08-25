@@ -1,3 +1,4 @@
+#![recursion_limit = "256"]
 /*
  *  Copyright (c) 2026 Proton AG
  *  This file is part of Proton AG and Proton Pass.
