@@ -1,0 +1,14 @@
+pass-cli/src/main.rs
+  h_9df9c32c3f321d 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.24",
+  "base_commit_sha": "fc2f7f1941d1a653897da3a0fbff6ad08458b588",
+  "prompts": {},
+  "humans": {
+    "h_9df9c32c3f321d": {
+      "author": "Rui Chen <rui@chenrui.dev>"
+    }
+  }
+}
